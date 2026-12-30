@@ -1,0 +1,13 @@
+build/
+test/data/
+__pycache__/
+backup/
+# Disk images and third-party programs are not distributed here
+*.dsk
+*.mgt
+*.sad
+*.img
+*.hdf
+*.zip
+*.exe
+*.dll
